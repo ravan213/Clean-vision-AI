@@ -1,0 +1,54 @@
+application link🔗- 
+https://mgx-6ml39dale8x.mgx.world
+
+Description 
+♻️ **CleanVision AI – Smart Waste Sorting System**
+
+ 🔹 **Problem**
+
+Manual waste segregation is slow, unsafe, and inaccurate. It exposes workers to health risks and reduces recycling efficiency.
+
+
+🔹 **AI Solution**
+
+**CleanVision AI** uses a camera and AI model to detect types of waste (plastic, paper, glass, metal, organic) and automatically sorts them using a conveyor and servo motors.
+
+---
+
+🔹 **Working**
+
+1. Waste placed on a conveyor belt.
+2. Camera captures the image.
+3. AI (YOLOv8 / OpenCV) identifies the waste type.
+4. Arduino activates the correct servo to sort it into bins.
+5. Dashboard shows data and stats.
+
+
+ 🔹 **Modules**
+
+* Image Capture
+* AI Detection
+* Controller (Arduino/ESP32)
+* Conveyor & Sorting
+* Data Display (optional)
+
+
+### 🔹 **Tech Used**
+
+Python, OpenCV, YOLOv8, Raspberry Pi, Arduino, Servo Motors, Conveyor Belt.
+
+
+
+### 🔹 **Benefits**
+
+✅ Fast and safe waste segregation
+✅ Supports recycling and smart city goals
+✅ Reduces human effort and risk
+
+
+
+🔹 **Future Scope**
+
+* IoT sensors for bin monitoring
+* Solar-powered version
+* Mobile app for live tracking
